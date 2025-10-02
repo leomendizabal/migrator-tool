@@ -1,0 +1,158 @@
+{
+  "Body": {
+    "newName": "Body",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Box": {
+    "newName": "Box",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Breadcrumbs": {
+    "newName": "Breadcrumbs",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Button": {
+    "newName": "Button",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Checkbox": {
+    "newName": "Checkbox",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Divider": {
+    "newName": "Divider",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "FeedBackLayout": {
+    "newName": "FeedBackLayout",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Grid": {
+    "newName": "Grid",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Heading": {
+    "newName": "Heading",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "IconState": {
+    "newName": "IconState",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Link": {
+    "newName": "Link",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "ModuleBox": {
+    "newName": "ModuleBox",
+    "importFrom": "@brick-v2/core",
+    "props": {
+      "justifyFooter": null
+    }
+  },
+  "RadioButton": {
+    "newName": "RadioButton",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "SideDrawer": {
+    "newName": "SideDrawer",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Typography": {
+    "newName": "Body",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Card": {
+    "newName": "Card",
+    "importFrom": "@brick-v2/core",
+    "props": {
+      "empty": null,
+      "noHover": null,
+      "centerContent": null,
+      "contentDirection": null
+    }
+  },
+  "Modal": {
+    "newName": "Modal",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Loading": {
+    "newName": "Loading",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "ProfileMenu": {
+    "newName": "ProfileMenu",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "List": {
+    "newName": "List",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "ProgressTracker": {
+    "newName": "ProgressTracker",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Swipe": {
+    "newName": "Swipe",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Select": {
+    "newName": "Select",
+    "importFrom": "@brick-v2/form",
+    "props": {
+      "zIndex": {
+        "__toNumber": true
+      }
+    }
+  },
+  "TextInput": {
+    "newName": "InputText",
+    "importFrom": "@brick-v2/form",
+    "props": {}
+  },
+  "IconSvg": {
+    "newName": "IconSvg",
+    "importFrom": "@brick-v2/icons",
+    "props": {}
+  },
+  "useTheme": {
+    "newName": "useTheme",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Tooltip": {
+    "newName": "Tooltip",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Chip": {
+    "newName": "Chip",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  },
+  "Toast": {
+    "newName": "Toast",
+    "importFrom": "@brick-v2/core",
+    "props": {}
+  }
+}
