@@ -4,15 +4,16 @@ import * as fs from "fs";
 
 export async function runCodemod(targetPath: string, mappingFile?: string) {
   const transformPath = path.resolve(__dirname, "./transforms/migrate.js");
-  const mappingPath =
-    mappingFile || path.resolve(process.cwd(), "mapping.json");
+  const mappingPath = mappingFile
+    ? path.resolve(process.cwd(), mappingFile)
+    : path.resolve(__dirname, "../mapping.json");
 
   if (!fs.existsSync(mappingPath)) {
     throw new Error(`Mapping file not found: ${mappingPath}`);
   }
 
   console.log(`🚀 DS migrator running on ${targetPath}`);
-  console.log(`📖 Using mapping file: ${mappingPath}`);
+  console.log(`📖 Using ${mappingFile ? 'custom' : 'default'} mapping file: ${mappingPath}`);
 
   const options = {
     transform: transformPath,

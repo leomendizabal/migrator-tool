@@ -5,6 +5,10 @@
   "bin": {
     "ds-migrator": "dist/index.js"
   },
+  "files": [
+    "dist",
+    "mapping.json"
+  ],
   "dependencies": {
     "jscodeshift": "^0.15.0"
   },
@@ -13,6 +17,7 @@
   },
   "devDependencies": {
     "@types/jscodeshift": "^17.3.0",
-    "@types/node": "^24.3.0"
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.3"
   }
 }

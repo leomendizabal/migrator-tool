@@ -11,9 +11,7 @@ export default function transformer(file: any, api: any, options: any) {
   const root = j(file.source);
 
   // --- Load mapping dynamically ---
-  const mappingPath = options.mapping
-    ? path.resolve(process.cwd(), options.mapping)
-    : path.resolve(__dirname, "../../mapping.json");
+  const mappingPath = options.mapping || path.resolve(__dirname, "../../mapping.json");
 
   if (!fs.existsSync(mappingPath)) {
     throw new Error(`Mapping file not found: ${mappingPath}`);
