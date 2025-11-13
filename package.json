@@ -1,16 +1,28 @@
 {
-  "name": "@nave-plataforma/ds-migrator",
+  "name": "ds-migrator",
   "version": "1.0.0",
+  "description": "Codemod para migrar @brick/* a @brick-v2/*",
   "main": "dist/index.js",
   "bin": {
     "ds-migrator": "dist/index.js"
   },
   "dependencies": {
-    "jscodeshift": "^0.15.0"
+    "jscodeshift": "^0.15.0",
+    "yargs": "^17.7.2"
   },
   "scripts": {
-    "build": "tsc"
+    "build": "tsc",
+    "dev": "tsc -w",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build"
   },
+  "files": ["dist"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leomendizabal/migrator-tool.git"
+  },
+  "keywords": ["codemod", "jscodeshift", "migration", "brick", "design-system"],
+  "license": "MIT",
   "devDependencies": {
     "@types/jscodeshift": "^17.3.0",
     "@types/node": "^24.3.0"
